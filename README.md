@@ -1,6 +1,6 @@
 I make AI compute fast, efficient, and reliable, from the serving layer down to the hardware and the power behind it.
 
-Senior Software Engineer on an inference data plane at an AI company (New York); previously AWS, on payments and IoT. Rust, C++, and distributed systems.
+Senior Software Engineer on an inference data plane at an AI company, New York. Before that, nearly four years at AWS on fault-tolerant, multi-tenant payment and IoT systems. Rust, C++ and Python.
 
 **Get in touch:** happy to talk about inference performance, benchmarking methodology, or payments correctness. [ryan.j.hamby@gmail.com](mailto:ryan.j.hamby@gmail.com)
 
